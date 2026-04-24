@@ -1,7 +1,6 @@
 import { useState, useEffect } from "react";
 import { Calendar, Award, Loader2, CheckCircle2 } from "lucide-react";
 import { motion } from "motion/react";
-import { ImageWithFallback } from "../figma/ImageWithFallback";
 import {
   Dialog,
   DialogContent,
@@ -163,14 +162,6 @@ export function DoctorsSection() {
                 viewport={{ once: true }}
                 className="bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-md hover:shadow-2xl transition-all group border border-gray-100 dark:border-gray-700"
               >
-                <div className="relative overflow-hidden h-72">
-                  <ImageWithFallback
-                    src={doctor.image_url || "https://images.unsplash.com/photo-1622253692010-333f2da6031d?q=80&w=1000&auto=format&fit=crop"}
-                    alt={doctor.name}
-                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-blue-900/80 dark:from-gray-900/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
-                </div>
                 <div className="p-6">
                   <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-2">
                     {doctor.name}

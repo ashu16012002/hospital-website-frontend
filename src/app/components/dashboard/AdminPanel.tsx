@@ -419,7 +419,10 @@ export function AdminPanel({ token }: { token: string }) {
                                 <tr key={doc.id} className="hover:bg-gray-50">
                                     <td className="px-6 py-4">
                                         <p className="font-bold text-sm">{doc.name}</p>
-                                        <p className="text-[10px] font-black tracking-widest text-gray-400 uppercase">{doc.speciality}</p>
+                                        <div className="flex flex-col">
+                                          <p className="text-[10px] font-black tracking-widest text-gray-400 uppercase">{doc.speciality}</p>
+                                          {doc.email && <p className="text-[10px] text-blue-500 font-medium">{doc.email}</p>}
+                                        </div>
                                     </td>
                                     <td className="px-6 py-4 text-right">
                                         <button onClick={() => handleDeleteDoctor(doc.id)} className="text-red-300 hover:text-red-600"><Trash2 className="w-4 h-4" /></button>

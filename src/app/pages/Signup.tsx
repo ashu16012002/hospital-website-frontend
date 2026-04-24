@@ -31,7 +31,7 @@ export function Signup() {
         full_name: fullName,
         age: age ? parseInt(age) : null,
         phone,
-        role: 'Patient'
+        role: 'PATIENT'
       });
       
       // 2. Log in automatically after signup
